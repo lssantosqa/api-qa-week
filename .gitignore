@@ -1,1 +1,8 @@
 node_modules
+relatórios/
+mochawesome-report/
+coverage/
+*.log
+npm-debug.log*
+.env
+.DS_Store
